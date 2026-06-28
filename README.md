@@ -1,86 +1,82 @@
-# 📝 Feedback Rating App
+# Feedback Rating App
 
-A simple and interactive React application that allows users to **add, update, and delete feedback**. This project uses a **mock REST API** with **json-server** to simulate real backend functionality.
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-## 🚀 Features
+## Overview
+The Feedback Rating App is a simple React application that demonstrates how to build a full‑stack feedback system using a mock REST API powered by **json‑server**. Users can create, edit, and delete feedback entries, with real‑time updates reflected in the UI.
 
-* ✅ **Add Feedback** – Users can submit new feedback.
-* ✏️ **Update Feedback** – Edit existing feedback.
-* ❌ **Delete Feedback** – Remove feedback entries.
-* 🔄 **Live API Interaction** – Interacts with a mock REST API powered by **json-server**.
+## Features
+- Add new feedback with rating and comments
+- Edit existing feedback
+- Delete feedback entries
+- Persist data using a mock REST API (`json-server`)
+- Global state management via React Context API
+- Styled with Styled Components
 
-## 🛠 Concepts Covered
+## Tech Stack
+- **Frontend:** React 18, Styled Components
+- **Backend (mock):** json-server
+- **State Management:** React Context API
+- **Tooling:** npm, Create React App
 
-This project demonstrates key React concepts including:
+## Getting Started
 
-* **Components** – Modular and reusable UI components.
-* **JSX** – Structuring UI using JSX syntax.
-* **State Management** – Component-level and App-level state.
-* **Styled Components** – Styling React components dynamically.
-* **Event Handling** – Handling form submissions and UI events.
-* **Lists & Keys** – Rendering dynamic lists efficiently.
-* **Forms** – Controlled form components for user input.
-* **Context API** – Managing global state.
-* **HTTP Requests** – Fetching and updating data using REST API.
+### Prerequisites
+- Node.js (v14 or later)
+- npm (comes with Node)
 
-## 🛠 Technologies Used
-
-* **Frontend:** React.js
-* **API:** Mock REST API using [json-server](https://github.com/typicode/json-server)
-* **Styling:** Styled Components
-* **State Management:** React State & Context API
-
-## 💻 Installation
-
-1. Clone the repository:
+### Installation
 
 ```bash
+# Clone the repo
 git clone https://github.com/your-username/feedback-rating-app.git
-```
-
-2. Navigate to the project directory:
-
-```bash
 cd feedback-rating-app
-```
 
-3. Install dependencies:
-
-```bash
+# Install dependencies
 npm install
 ```
 
-4. Start **json-server** to run the mock API:
+### Running the Application
 
-```bash
-npm run server
-```
+1. **Start the mock API**
 
-5. Start the React development server:
+   ```bash
+   npm run server
+   ```
 
-```bash
-npm start
-```
+   This will launch `json-server` on `http://localhost:5000`.
 
-The app will run on [http://localhost:3000](http://localhost:3000).
+2. **Start the React development server**
 
-## 📂 Folder Structure
+   In a new terminal window/tab:
 
-```
-src/
-├── components/   # Reusable UI components
-├── context/      # Context API setup
-├── App.js        # Main App component
-└── index.js      # Entry point
-```
+   ```bash
+   npm start
+   ```
 
-## 🤝 Contributing
+   Open your browser at `http://localhost:3000` to see the app.
 
-Contributions are welcome!
+### Available Scripts
 
-1. Fork the repository
-2. Create a branch (`git checkout -b feature/your-feature`)
-3. Commit your changes (`git commit -m 'Add some feature'`)
-4. Push to the branch (`git push origin feature/your-feature`)
-5. Open a Pull Request
+| Script | Description |
+|--------|-------------|
+| `npm start` | Runs the React app in development mode |
+| `npm run build` | Builds the app for production |
+| `npm run server` | Starts json-server with `db.json` as the data source |
+| `npm test` | Launches the test runner (if any) |
+
+## Usage Example
+
+1. Click **Add Feedback** to open the form.
+2. Choose a rating (1‑10) and type your comment.
+3. Press **Send** to submit. The feedback appears in the list.
+4. Use the edit (pencil) or delete (trash) icons on each feedback item to modify or remove it.
+
+## Contributing
+
+We welcome contributions! Please see the [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduct, the process for submitting pull requests, and guidelines for developing new features.
+
+## License
+
+This project is licensed under the MIT License – see the [LICENSE](LICENSE) file for details.
 
